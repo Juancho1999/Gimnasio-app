@@ -1,0 +1,378 @@
+/* Perfil Page - Estilo Vikingo */
+:root {
+  --viking-black: #0d0d0d;
+  --viking-dark: #1a1a1a;
+  --viking-gray: #2d2d2d;
+  --viking-light-gray: #404040;
+  --viking-gold: #c9a227;
+  --viking-gold-light: #e6c65c;
+  --viking-green: #22c55e;
+  --viking-red: #ef4444;
+  --viking-white: #e5e5e5;
+  --viking-text: #a0a0a0;
+}
+
+.perfil-container {
+  min-height: 100vh;
+  padding: 2rem 3rem;
+  background: var(--viking-black);
+}
+
+/* Menú de opciones */
+.perfil-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.perfil-title {
+  font-size: 2.5rem;
+  color: var(--viking-gold);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.perfil-subtitle {
+  color: var(--viking-text);
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+}
+
+.perfil-opciones {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 800px;
+}
+
+.opcion-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--viking-dark);
+  border: 1px solid var(--viking-gray);
+  border-radius: 8px;
+  padding: 2.5rem 3rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 250px;
+}
+
+.opcion-card:hover {
+  border-color: var(--viking-gold);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(201, 162, 39, 0.1);
+}
+
+.opcion-icon {
+  font-size: 3rem;
+  color: var(--viking-gold);
+}
+
+.opcion-title {
+  color: var(--viking-white);
+  font-size: 1.25rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.opcion-desc {
+  color: var(--viking-text);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* Página de formulario */
+.perfil-form-page {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.back-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: 1px solid var(--viking-gray);
+  color: var(--viking-text);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+  font-size: 0.85rem;
+}
+
+.back-btn:hover {
+  color: var(--viking-gold);
+  border-color: var(--viking-gold);
+}
+
+.perfil-form-page .perfil-title {
+  font-size: 1.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Tarjeta de perfil */
+.perfil-card {
+  background: var(--viking-dark);
+  border: 1px solid var(--viking-gray);
+  border-radius: 8px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.perfil-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.perfil-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.perfil-label {
+  color: var(--viking-gold);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.field-icon {
+  font-size: 0.9rem;
+}
+
+.perfil-value {
+  padding: 0.875rem 1rem;
+  background: var(--viking-black);
+  border: 1px solid var(--viking-gray);
+  border-radius: 4px;
+  color: var(--viking-white);
+  font-size: 1rem;
+}
+
+.perfil-value.email {
+  color: var(--viking-text);
+}
+
+.perfil-value.url a {
+  color: var(--viking-gold);
+  text-decoration: none;
+}
+
+.perfil-value.url a:hover {
+  text-decoration: underline;
+}
+
+.perfil-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.perfil-input {
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--viking-gray);
+  border-radius: 4px;
+  background: var(--viking-black);
+  color: var(--viking-white);
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.perfil-input:focus {
+  border-color: var(--viking-gold);
+}
+
+.perfil-input::placeholder {
+  color: var(--viking-text);
+}
+
+.perfil-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.perfil-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  flex: 1;
+}
+
+.perfil-btn.edit {
+  background: var(--viking-gold);
+  color: var(--viking-black);
+  margin-top: 0.5rem;
+}
+
+.perfil-btn.edit:hover {
+  background: var(--viking-gold-light);
+  transform: translateY(-2px);
+}
+
+.perfil-btn.save {
+  background: var(--viking-gold);
+  color: var(--viking-black);
+}
+
+.perfil-btn.save:hover:not(:disabled) {
+  background: var(--viking-gold-light);
+  transform: translateY(-2px);
+}
+
+.perfil-btn.save:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.perfil-btn.cancel {
+  background: transparent;
+  border: 1px solid var(--viking-gray);
+  color: var(--viking-text);
+}
+
+.perfil-btn.cancel:hover {
+  border-color: var(--viking-red);
+  color: var(--viking-red);
+}
+
+/* Popup */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9998;
+  animation: fadeIn 0.3s ease;
+}
+
+.popup-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--viking-dark);
+  border: 2px solid;
+  padding: 1.5rem 2.5rem;
+  border-radius: 8px;
+  animation: slideUp 0.3s ease;
+}
+
+.popup-message.success {
+  border-color: var(--viking-green);
+}
+
+.popup-message.success .popup-icon {
+  color: var(--viking-green);
+}
+
+.popup-message.error {
+  border-color: var(--viking-red);
+}
+
+.popup-message.error .popup-icon {
+  color: var(--viking-red);
+}
+
+.popup-icon {
+  font-size: 2rem;
+}
+
+.popup-message p {
+  color: var(--viking-white);
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Loading */
+.loading {
+  color: var(--viking-gold);
+  font-size: 1rem;
+  letter-spacing: 1px;
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .perfil-container {
+    padding: 1.5rem;
+  }
+
+  .perfil-opciones {
+    flex-direction: column;
+  }
+
+  .opcion-card {
+    min-width: 100%;
+  }
+
+  .perfil-card {
+    padding: 1.5rem;
+  }
+
+  .perfil-actions {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .perfil-container {
+    padding: 1rem;
+  }
+
+  .perfil-card {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,52 @@
+/* Estilo Vikingo Minimalista */
+:root {
+  --viking-black: #0d0d0d;
+  --viking-dark: #1a1a1a;
+  --viking-gray: #2d2d2d;
+  --viking-light-gray: #404040;
+  --viking-gold: #c9a227;
+  --viking-gold-light: #e6c65c;
+  --viking-red: #8b2500;
+  --viking-red-light: #cd3700;
+  --viking-white: #e5e5e5;
+  --viking-text: #a0a0a0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--viking-black);
+  color: var(--viking-white);
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Scrollbar más estrecha para móviles */
+@media (max-width: 480px) {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--viking-dark);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--viking-gray);
+    border-radius: 3px;
+  }
+}
